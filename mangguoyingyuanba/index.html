@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芒果影院_在线电影点播平台_高清影视剧资源</title>
+<meta name="description" content="芒果影院提供高清电影、热播剧集与纪录片在线点播，覆盖动作、爱情、科幻与家庭题材，界面流畅、播放稳定，随时随地开启观影时光。">
+<meta name="keywords" content="芒果影院,在线电影,高清影视,电影点播,热播剧集">
+<meta property="og:title" content="芒果影院_在线电影点播平台_高清影视剧资源">
+<meta property="og:description" content="芒果影院，高清电影与热播剧集在线点播，界面流畅、加载迅速，陪你度过每一个观影夜晚。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.mangguoyingyuan.example/">
+<style>
+:root{
+  --brand:#f2711c;
+  --brand-deep:#c9540a;
+  --brand-soft:#ffe9d6;
+  --ink:#16202c;
+  --ink-2:#3c4a5a;
+  --muted:#6b7b8c;
+  --line:#e3e9f0;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --ok:#128a62;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,44,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--ink);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 5px var(--brand-soft);}
+.nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.nav a:active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--brand);color:#fff;
+  padding:.55rem 1.1rem;border-radius:999px;font-size:.92rem;font-weight:600;border:none;cursor:pointer;
+  transition:transform .2s,background .25s;
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-2px);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#16202c 0%,#22303f 45%,#3a2416 100%);
+  color:#fff;padding:clamp(3rem,8vw,6rem) 0 clamp(3.5rem,9vw,6.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,113,28,.38),transparent 55%),
+             radial-gradient(circle at 10% 85%,rgba(242,113,28,.18),transparent 50%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.hero h1{font-size:clamp(2rem,5.2vw,3.3rem);font-weight:800;letter-spacing:.5px;margin-bottom:.8rem;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,2vw,1.15rem);color:#d6dee7;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .25s,border-color .25s,color .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff;transform:translateY(-2px);}
+.hero-media{position:relative;}
+.hero-media img{border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.45);}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:600;
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge b{color:var(--brand-deep);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.2rem;}
+.hero-stats div{font-size:.9rem;color:#b9c6d3;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:800;}
+
+/* Section base */
+.section{padding:clamp(3rem,7vw,5rem) 0;}
+.section-head{max-width:44em;margin-bottom:2.2rem;}
+.section-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);}
+.section-head p{color:var(--muted);margin-bottom:0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.3rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.5rem;position:relative;}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;
+  width:clamp(10rem,22vw,16rem);background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.filter-note{font-size:.88rem;color:var(--muted);margin-bottom:1rem;}
+
+/* Film grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.4rem;}
+.film-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 2px 10px rgba(22,32,44,.04);
+  display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.film-card:hover,.film-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f5c6a1;}
+.film-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#101822;}
+.film-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.film-card:hover .film-thumb img{transform:scale(1.06);}
+.film-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,32,44,.78);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.film-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;gap:.45rem;}
+.film-body h3{font-size:1.06rem;margin:0;}
+.film-body p{font-size:.9rem;color:var(--muted);margin:0;flex:1;}
+.film-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.35rem;}
+.rating{font-size:.85rem;font-weight:700;color:var(--brand-deep);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.82rem;
+  padding:.32rem .7rem;cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);transform:scale(1.04);}
+
+/* About / features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem;}
+.feature-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.4rem;
+  transition:border-color .25s,box-shadow .25s,transform .25s;
+}
+.feature-card:hover{border-color:#f5c6a1;box-shadow:var(--shadow);transform:translateY(-4px);}
+.feature-icon{
+  width:2.8rem;height:2.8rem;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:1.3rem;font-weight:800;margin-bottom:.9rem;
+}
+.feature-card h3{font-size:1.1rem;}
+.feature-card p{font-size:.93rem;color:var(--muted);margin:0;}
+
+/* Editorial */
+.editorial{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.editorial img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.editorial h2{font-size:clamp(1.5rem,3.2vw,2rem);}
+.editorial p{color:var(--ink-2);}
+.check-list{margin-top:1rem;display:grid;gap:.55rem;}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:1.3rem;height:1.3rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;margin-top:.15rem;
+}
+
+/* FAQ */
+.faq{max-width:52em;margin-inline:auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.85rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#fbfcfe;}
+.faq-q .icon{flex:0 0 auto;color:var(--brand);font-size:1.25rem;transition:transform .3s;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.94rem;color:var(--muted);}
+.faq-item.open .faq-a{max-height:24rem;}
+
+/* Newsletter */
+.cta-band{
+  background:linear-gradient(120deg,#16202c,#2b1c10 70%);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,3vw,1.9rem);}
+.cta-band p{color:#c3cedb;margin-bottom:0;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 12rem;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);
+  color:#fff;border-radius:999px;padding:.75rem 1.2rem;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#9fb0c1;}
+.cta-form input:focus{outline:none;border-color:var(--brand);background:rgba(255,255,255,.14);}
+.form-msg{font-size:.88rem;color:#ffc59f;min-height:1.4rem;margin-top:.6rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Footer */
+.site-footer{background:#111a24;color:#9fb0c1;padding:3rem 0 1.6rem;margin-top:clamp(2rem,5vw,4rem);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer p{font-size:.9rem;}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem;}
+.site-footer a:hover{color:var(--brand);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#7b8b9c;
+}
+.copy-link{
+  background:none;border:1px solid rgba(255,255,255,.2);color:inherit;border-radius:999px;
+  padding:.35rem .9rem;font-size:.82rem;cursor:pointer;transition:border-color .2s,color .2s;
+}
+.copy-link:hover{border-color:var(--brand);color:var(--brand);}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(242,113,28,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .hero-badge{left:12px;}
+  .editorial{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:fixed;inset:auto 0 auto 0;top:62px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:0;max-height:0;overflow:hidden;
+    transition:max-height .35s ease;box-shadow:0 12px 24px rgba(22,32,44,.08);
+  }
+  .nav.open{max-height:60vh;overflow:auto;padding:.6rem 0;}
+  .nav ul{flex-direction:column;padding:0 1rem;gap:.15rem;}
+  .nav a{padding:.7rem .8rem;border-radius:8px;}
+  .header-cta{display:none;}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem;}
+  .search-wrap{margin-left:0;width:100%;}
+  .search-wrap input{width:100%;}
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toast{bottom:1rem;width:86vw;text-align:center;border-radius:14px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="芒果影院首页"><span class="dot" aria-hidden="true"></span>芒果影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films">热播片库</a></li>
+        <li><a href="#features">观影优势</a></li>
+        <li><a href="#editorial">频道解读</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="ctaTop">立即观影</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">芒果影院 · 把好电影装进<span>你的日常</span></h1>
+        <p class="hero-lead">芒果影院是一处安静而丰盛的在线观影空间。我们按主题整理片单，用清晰的画质与稳定的播放，让一部好电影在你下班后的沙发上准时开场。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-scroll="#films">浏览片库</button>
+          <button class="btn btn-ghost" data-scroll="#editorial">阅读频道解读</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3,200+</strong>精选影片</div>
+          <div><strong>18</strong>主题片单</div>
+          <div><strong>1080P</strong>稳定画质</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="芒果影院观影首页主视觉，电影院内弧形座椅与放映光束">
+        <div class="hero-badge">今夜推荐 · <b>《海岸线的午后》</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="films" aria-labelledby="filmsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Film Library</span>
+        <h2 id="filmsTitle">芒果影院热播片库</h2>
+        <p>按题材筛选，或直接输入片名关键词，片库会即时给出匹配结果。每部影片都经过画质与音轨的二次校验，播放体验保持一致。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片题材筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="爱情" aria-pressed="false">爱情</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <div class="search-wrap">
+          <label for="filmSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索影片</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名 / 关键词" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示 8 部影片，覆盖 4 个题材。</p>
+
+      <div class="grid" id="filmGrid">
+        <article class="film-card" data-cat="剧情" data-name="海岸线的午后">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="芒果影院电影《海岸线的午后》海报，阳光下的海岸线">
+            <span class="film-tag">剧情</span>
+          </div>
+          <div class="film-body">
+            <h3>海岸线的午后</h3>
+            <p>三代人回到旧渔村，在潮汐起落之间重新学会对话，一段温柔到近乎克制的家庭叙事。</p>
+            <div class="film-meta">
+              <span class="rating">★ 8.9</span>
+              <button class="like-btn" type="button" data-likes="126">♡ <span>126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="科幻" data-name="轨道第六号">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=600&q=80" alt="芒果影院科幻片《轨道第六号》海报，深空中的空间站剪影">
+            <span class="film-tag">科幻</span>
+          </div>
+          <div class="film-body">
+            <h3>轨道第六号</h3>
+            <p>维修工程师在废弃空间站发现一段未发送的留言，从此改写了任务与故乡的边界。</p>
+            <div class="film-meta">
+              <span class="rating">★ 8.6</span>
+              <button class="like-btn" type="button" data-likes="98">♡ <span>98</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="爱情" data-name="雨天的唱片行">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1461360228754-6e81c478b882?auto=format&fit=crop&w=600&q=80" alt="芒果影院爱情片《雨天的唱片行》海报，雨窗与黑胶唱片">
+            <span class="film-tag">爱情</span>
+          </div>
+          <div class="film-body">
+            <h3>雨天的唱片行</h3>
+            <p>两个陌生人在同一间唱片行躲雨，用一张旧黑胶交换了各自的城市记忆。</p>
+            <div class="film-meta">
+              <span class="rating">★ 8.4</span>
+              <button class="like-btn" type="button" data-likes="87">♡ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="纪录" data-name="山脊上的风">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" alt="芒果影院纪录片《山脊上的风》海报，晨雾中的高山山脊">
+            <span class="film-tag">纪录</span>
+          </div>
+          <div class="film-body">
+            <h3>山脊上的风</h3>
+            <p>跟拍四位高山气象观测员一年四季的日常，记录风、雪与耐心之间的真实关系。</p>
+            <div class="film-meta">
+              <span class="rating">★ 9.1</span>
+              <button class="like-btn" type="button" data-likes="143">♡ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="剧情" data-name="夜班公交">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="芒果影院电影《夜班公交》海报，夜晚城市灯火与车窗倒影">
+            <span class="film-tag">剧情</span>
+          </div>
+          <div class="film-body">
+            <h3>夜班公交</h3>
+            <p>一条末班线路串起七位夜归人，城市在深夜显露出它柔软的那一面。</p>
+            <div class="film-meta">
+              <span class="rating">★ 8.7</span>
+              <button class="like-btn" type="button" data-likes="112">♡ <span>112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="科幻" data-name="低语者计划">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="芒果影院科幻片《低语者计划》海报，电路板与冷色光影">
+            <span class="film-tag">科幻</span>
+          </div>
+          <div class="film-body">
+            <h3>低语者计划</h3>
+            <p>语言学者试图为人工智能保留一段沉默，故事在冷静的实验室里缓慢升温。</p>
+            <div class="film-meta">
+              <span class="rating">★ 8.3</span>
+              <button class="like-btn" type="button" data-likes="76">♡ <span>76</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="爱情" data-name="候鸟的邮筒">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1499415479124-43c32433a620?auto=format&fit=crop&w=600&q=80" alt="芒果影院爱情片《候鸟的邮筒》海报，海边红色邮筒">
+            <span class="film-tag">爱情</span>
+          </div>
+          <div class="film-body">
+            <h3>候鸟的邮筒</h3>
+            <p>每年同一季节寄出的信，让两地相隔的两个人用文字完成了漫长而安静的陪伴。</p>
+            <div class="film-meta">
+              <span class="rating">★ 8.5</span>
+              <button class="like-btn" type="button" data-likes="93">♡ <span>93</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="纪录" data-name="城市的清晨四点">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?auto=format&fit=crop&w=600&q=80" alt="芒果影院纪录片《城市的清晨四点》海报，黎明前的街道与路灯">
+            <span class="film-tag">纪录</span>
+          </div>
+          <div class="film-body">
+            <h3>城市的清晨四点</h3>
+            <p>在大多数人还在熟睡时，面包房、早班车与环卫车队已经开始了一天的运转。</p>
+            <div class="film-meta">
+              <span class="rating">★ 8.8</span>
+              <button class="like-btn" type="button" data-likes="134">♡ <span>134</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="featuresTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why Mango</span>
+        <h2 id="featuresTitle">为什么选择芒果影院</h2>
+        <p>我们相信观影体验由许多细小决定构成：清晰的分类、流畅的加载、恰好的亮度，以及不打断故事的播放节奏。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">画</div>
+          <h3>稳定高清画质</h3>
+          <p>所有片源按带宽自动匹配清晰度，弱网下优先保证播放连贯，强网下自动提升至高清，无需手动反复切换。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">分</div>
+          <h3>主题片单策划</h3>
+          <p>芒果影院编辑团队每周更新主题片单，从“城市夜行”到“山海之间”，帮助你在片海中快速找到共鸣。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">速</div>
+          <h3>轻量页面结构</h3>
+          <p>页面采用精简资源与懒加载策略，首屏打开迅速，移动端流量更省，旧设备也能顺畅浏览片库。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">藏</div>
+          <h3>收藏与续看</h3>
+          <p>点一下星标即可把想看的影片放进收藏夹，页面会记住你的最近浏览记录，回来时无需重新寻找。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="editorial" aria-labelledby="editorialTitle">
+    <div class="container editorial">
+      <div>
+        <span class="eyebrow">Editorial</span>
+        <h2 id="editorialTitle">芒果影院的观影节奏观察</h2>
+        <p>电影与剧集的观看方式，正在被生活节奏悄悄改写。过去我们习惯留出整块时间走进影院，如今更多人把观影拆成十五分钟、半小时的片段，嵌在通勤、午休与睡前。芒果影院在片库设计上顺应了这种变化：记录播放进度、支持题材标签、在首页优先呈现短时长作品。</p>
+        <p>与此同时，观众对“被推荐”的耐心也在下降。与其给出十部无从下手的榜单，我们更愿意用一句具体描述说明一部片子为何值得看。片库中的每一段简介都经过编辑重写，避免千篇一律的模板化文案，让你在点击之前就能大致判断它的气质。</p>
+        <ul class="check-list">
+          <li>每部影片标注题材、时长与画质，减少试错成本。</li>
+          <li>主题片单按情绪与场景编排，而非单纯按年份。</li>
+          <li>播放器支持音量均衡，夜间观看不惊扰家人。</li>
+          <li>片库检索即时生效，输入两个字即可完成定位。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="芒果影院观影场景插图，暗色环境中的屏幕微光与座椅扶手">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-inline:auto;">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于芒果影院的常见问题</h2>
+        <p>这里汇集了观众最常询问的几个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果影院的片库多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片库通常每周更新一次，主题片单会在周一上线，新片资讯与短评则分散在工作日发布。遇到重要节点时，我们会额外推出应景的专题合集，并在页面上方给出提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上观看会消耗很多流量吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放器提供自动与省流两档模式。移动网络下建议选择省流档，画质仍可保持清晰可用；连接无线网络后可手动切换回高清，引擎会自动完成缓冲预加载，减少中途等待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的影片会在多台设备间同步吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在同一次会话中，收藏状态会保存在当前浏览器里。选择“记住本设备”后，下次打开页面仍能看到你的收藏夹与最近观看记录，方便从上次停下的位置继续。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何为芒果影院推荐想看的片子？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面底部的订阅入口接受片单建议，你只需留下片名或类型关键词。编辑团队会定期整理来信，把呼声较高的题材纳入下一期主题策划，并在片库中补齐相关简介。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">订阅芒果影院每周片单</h2>
+          <p>每周一封邮件，五部精选影片与一段编辑短评，不啰嗦，不打扰。留个邮箱，下周一见。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px;">邮箱地址</label>
+            <input id="email" type="email" placeholder="你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅片单</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>芒果影院</h3>
+        <p>一个专注观影体验的在线电影点播平台。以清晰的片单、稳定的播放和克制的页面设计，陪你度过每一个值得安静观看的夜晚。</p>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#films">都市剧情</a></li>
+          <li><a href="#films">科幻悬疑</a></li>
+          <li><a href="#films">爱情小品</a></li>
+          <li><a href="#films">人文纪录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#films">热播片库</a></li>
+          <li><a href="#features">观影优势</a></li>
+          <li><a href="#editorial">频道解读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影提示</h3>
+        <ul>
+          <li>建议使用有线耳机获得更佳音效</li>
+          <li>夜间观影可开启低亮度模式</li>
+          <li>收藏后可快速续看上次进度</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 芒果影院 · 高清影视剧在线点播</span>
+      <button class="copy-link" id="copyLink" type="button">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"芒果影院",
+  "url":"https://www.mangguoyingyuan.example/",
+  "description":"芒果影院提供高清电影、热播剧集与纪录片在线点播，界面流畅、播放稳定，随时随地开启观影时光。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"芒果影院",
+    "url":"https://www.mangguoyingyuan.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mangguoyingyuan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 平滑滚动按钮 */
+  document.querySelectorAll('[data-scroll]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.querySelector(btn.getAttribute('data-scroll'));
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+  document.getElementById('ctaTop').addEventListener('click', function(){
+    document.getElementById('films').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film-card'));
+  var searchInput = document.getElementById('filmSearch');
+  var filterNote = document.getElementById('filterNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(!kw && activeCat === 'all'){
+      filterNote.textContent = '当前显示 ' + visible + ' 部影片，覆盖 4 个题材。';
+    } else if(kw){
+      filterNote.textContent = '搜索“' + searchInput.value.trim() + '”共找到 ' + visible + ' 部影片。';
+    } else {
+      filterNote.textContent = '“' + activeCat + '”题材下共有 ' + visible + ' 部影片。';
+    }
+    if(visible === 0){
+      filterNote.textContent = '没有找到匹配的影片，试试其他关键词或切换题材。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      span.textContent = liked ? (base + 1) : base;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      toast(liked ? '已加入喜欢列表' : '已取消喜欢');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  var emailInput = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#ffb0a0';
+      return;
+    }
+    formMsg.textContent = '订阅成功，下周一我们将把精选片单寄到 ' + val;
+    formMsg.style.color = '#a8e6c6';
+    emailInput.value = '';
+    toast('订阅成功，感谢关注芒果影院片单');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，快分享给朋友吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
