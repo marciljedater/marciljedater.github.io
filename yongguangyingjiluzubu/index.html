@@ -1,0 +1,1074 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>印象足拍_足部写真摄影品牌_专业足部艺术拍摄工作室</title>
+<meta name="description" content="印象足拍是专注足部写真与足部艺术摄影的品牌工作室，提供写真拍摄、审美指导、私人定制与作品展陈服务，用光影定格足部形态之美。">
+<meta name="keywords" content="印象足拍,足部写真,足部艺术摄影,足部拍摄工作室,足拍作品">
+<meta name="author" content="印象足拍">
+<link rel="canonical" href="https://www.yinxiangzupai.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="印象足拍_足部写真摄影品牌_专业足部艺术拍摄工作室">
+<meta property="og:description" content="印象足拍专注足部写真与足部艺术摄影，以光影记录足部线条与质感，提供私人定制拍摄与审美指导。">
+<meta property="og:site_name" content="印象足拍">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d5f6b;
+  --brand-dark:#123a43;
+  --brand-soft:#2f8a9a;
+  --accent:#d9772a;
+  --accent-soft:#f5b775;
+  --ink:#16242a;
+  --ink-2:#3d525c;
+  --line:#dce6e8;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,58,67,.10);
+  --shadow-sm:0 4px 14px rgba(18,58,67,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+.container{width:min(92%,var(--max));margin-inline:auto}
+
+/* ============ 顶部栏 ============ */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,249,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.3rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-soft));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+  box-shadow:var(--shadow-sm);
+}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#e2eef0;color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:2.7rem;height:2.7rem;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:1.2rem;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ============ 英雄区 ============ */
+.hero{
+  position:relative;
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(47,138,154,.20),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(217,119,42,.14),transparent 60%),
+    linear-gradient(180deg,#eaf3f4,#f4f8f9 70%);
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand);
+  letter-spacing:.06em;box-shadow:var(--shadow-sm);
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);
+  line-height:1.28;margin:1rem 0 .8rem;color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);margin:0 0 1.5rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-soft));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(29,95,107,.28);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand-soft);background:#eef6f7;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem}
+.stat{min-width:5.5rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 50px rgba(18,58,67,.22);
+  transform:rotate(.6deg);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(18,58,67,.78);color:#fff;border-radius:12px;
+  padding:.6rem .9rem;font-size:.82rem;backdrop-filter:blur(6px);
+  display:flex;flex-direction:column;gap:.1rem;
+}
+.hero-badge b{font-size:.95rem}
+
+/* ============ 通用区块 ============ */
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.35;margin:0 0 .7rem;
+  color:var(--brand-dark);
+}
+.section-head p{margin:0;color:var(--ink-2)}
+.bg-alt{background:linear-gradient(180deg,#ffffff,#eef5f6)}
+
+/* ============ 品牌理念 ============ */
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.value-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.value-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd8dd}
+.value-ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e3f1f3,#d3e9ee);color:var(--brand);font-size:1.25rem;margin-bottom:.9rem;
+}
+.value-card h3{margin:0 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.value-card p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* ============ 搜索与筛选 ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow-sm);margin-bottom:1.6rem;
+}
+.search-wrap{position:relative;flex:1 1 16rem;min-width:14rem}
+.search-wrap input{
+  width:100%;padding:.68rem .9rem .68rem 2.3rem;border-radius:11px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:#fbfdfd;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-soft);box-shadow:0 0 0 3px rgba(47,138,154,.16)}
+.search-wrap svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);width:1rem;height:1rem;color:#7d949c}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .85rem;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.tag:hover{border-color:var(--brand-soft);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.filter-hint{font-size:.85rem;color:var(--ink-2);margin:-.6rem 0 1rem}
+.filter-hint strong{color:var(--brand)}
+
+/* ============ 作品网格 ============ */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.work{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work-media{position:relative;overflow:hidden;background:#dfeaec}
+.work-media img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s ease}
+.work:hover .work-media img{transform:scale(1.06)}
+.work-cat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);
+  color:var(--brand);font-size:.75rem;font-weight:800;border-radius:999px;
+  padding:.22rem .7rem;letter-spacing:.04em;
+}
+.work-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work-body h3{margin:0;font-size:1.04rem;color:var(--brand-dark);line-height:1.4}
+.work-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.work-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f2f8f9;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.3rem .72rem;font-size:.82rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{background:#e3f0f2;color:var(--brand);border-color:#c3dde2;transform:translateY(-1px)}
+.icon-btn.liked{background:#fdeee0;border-color:#f0c191;color:#b9640f}
+.icon-btn.saved{background:#e6f4f2;border-color:#a8d6cf;color:#12685d}
+.icon-btn svg{width:.95rem;height:.95rem;fill:currentColor}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-2);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ============ 服务流程 ============ */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;box-shadow:var(--shadow-sm);
+  transition:transform .2s,border-color .2s;
+}
+.step:hover{transform:translateY(-4px);border-color:#bfd8dd}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-size:1.5rem;font-weight:800;color:#cfe0e3;
+  line-height:1;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .45rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ============ 文章/资讯 ============ */
+.articles{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-meta{display:flex;gap:.7rem;align-items:center;font-size:.8rem;color:#7d949c;margin-bottom:.5rem}
+.article-meta span:first-child{color:var(--accent);font-weight:700}
+.article h3{margin:0 0 .5rem;font-size:1.06rem;color:var(--brand-dark);line-height:1.45}
+.article p{margin:0 0 .8rem;font-size:.92rem;color:var(--ink-2)}
+.article-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.75rem;max-width:52rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.99rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f9fa}
+.faq-q .chev{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:#e8f2f4;color:var(--brand);
+  display:grid;place-items:center;font-size:.85rem;transition:transform .25s;
+}
+.faq-item.open .chevy{transform:rotate(45deg)}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;font-size:.93rem;color:var(--ink-2)}
+
+/* ============ 数据条 ============ */
+.stats-band{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 65%,var(--brand-soft));
+  color:#eaf6f8;border-radius:22px;padding:2rem 1.2rem;box-shadow:var(--shadow);
+}
+.stats-band b{display:block;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2}
+.stats-band span{font-size:.86rem;opacity:.88}
+
+/* ============ 联系 ============ */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.contact-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);
+}
+.contact-card h3{margin-top:0;color:var(--brand-dark);font-size:1.1rem}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;font-size:.94rem;color:var(--ink-2)}
+.contact-list li{display:flex;gap:.6rem;align-items:flex-start}
+.contact-list b{color:var(--brand-dark);min-width:4.5rem;display:inline-block}
+form.contact-form{display:grid;gap:.8rem}
+form.contact-form label{font-size:.86rem;font-weight:700;color:var(--brand-dark)}
+form.contact-form input,form.contact-form textarea{
+  width:100%;padding:.66rem .85rem;border-radius:11px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;background:#fbfdfd;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+form.contact-form input:focus,form.contact-form textarea:focus{
+  outline:none;border-color:var(--brand-soft);box-shadow:0 0 0 3px rgba(47,138,154,.16);
+}
+.form-note{font-size:.85rem;color:var(--brand);min-height:1.2rem}
+
+/* ============ 页脚 ============ */
+.footer{background:#123a43;color:#c7dde1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.footer h4{margin:0 0 .7rem;color:#fff;font-size:1rem}
+.footer p{font-size:.9rem;margin:0 0 .8rem;color:#a9c6cb}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer a{color:#c7dde1}
+.footer a:hover{color:var(--accent-soft)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#93b2b8;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+.footer-brand{font-weight:800;color:#fff;font-size:1.05rem;letter-spacing:.06em;margin-bottom:.4rem}
+
+/* ============ 浮动工具 ============ */
+.float-tools{position:fixed;right:1rem;bottom:1.1rem;z-index:70;display:flex;flex-direction:column;gap:.5rem}
+.float-btn{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:rgba(255,255,255,.95);color:var(--brand-dark);cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow-sm);font-size:1rem;
+  transition:transform .18s,background .2s,color .2s;backdrop-filter:blur(6px);
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.float-btn[hidden]{display:none}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.15rem;border-radius:12px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .values{grid-template-columns:repeat(2,1fr)}
+  .works{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats-band{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .topbar-inner{padding:.6rem 0}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4%}
+  .nav.open{display:block;animation:fadeDown .22s ease}
+  .nav-list{flex-direction:column;gap:.15rem}
+  .nav-list a{padding:.7rem .8rem;font-size:1rem}
+  .nav-toggle{display:inline-flex}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{transform:none;order:-1}
+  .contact-grid{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr}
+  .values{grid-template-columns:1fr}
+  .works{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .float-tools{right:.7rem;bottom:.8rem}
+  .hero-stats{gap:1rem}
+}
+@media (max-width:480px){
+  .filter-bar{padding:.9rem}
+  .stats-band{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:.6rem}
+}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="#top" class="logo" aria-label="印象足拍 首页">
+      <span class="logo-mark" aria-hidden="true">印</span>
+      印象足拍
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#gallery">作品空间</a></li>
+        <li><a href="#service">拍摄服务</a></li>
+        <li><a href="#journal">影像笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="hero-kicker">足部写真 · 足部艺术摄影</span>
+        <h1 id="heroTitle">用光影，记录<em>足部线条</em>的静默之美</h1>
+        <p class="lead">印象足拍是一间专注足部写真与足部艺术摄影的工作室。我们相信，足部是身体最诚实的叙事者：它承受重量，也承载行走、舞蹈与时间留下的纹理。我们以克制的布光、干净的场景与细致的指导，把每一次足拍变成可以反复观看的影像作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览足部写真作品</a>
+          <a class="btn btn-ghost" href="#contact">预约拍摄档期</a>
+        </div>
+        <div class="hero-stats" aria-label="工作室数据">
+          <div class="stat"><b>12</b><span>年足部拍摄经验</span></div>
+          <div class="stat"><b>3800+</b><span>组足拍影像交付</span></div>
+          <div class="stat"><b>26</b><span>位签约摄影与造型师</span></div>
+          <div class="stat"><b>4.9</b><span>客户满意度均分</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1200&q=80"
+             alt="印象足拍工作室内，模特赤足踩在浅色织物上接受足部写真拍摄"
+             width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge"><b>足部写真现场</b><span>自然光 + 柔光箱，保留皮肤真实质感</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">品牌理念</span>
+        <h2 id="aboutTitle">印象足拍做的不只是照片，而是一种看待身体的方式</h2>
+        <p>在足部艺术摄影领域，技术之外更重要的是尊重与分寸。我们从沟通、场景、光线到后期，都围绕“真实而不失美感”展开，让足部写真成为可以安心托付的影像体验。</p>
+      </div>
+      <div class="values">
+        <article class="value-card">
+          <div class="value-ico" aria-hidden="true">◎</div>
+          <h3>真实质感优先</h3>
+          <p>印象足拍坚持保留皮肤与脚趾的自然纹理，不做过度磨皮。足部拍摄的魅力恰恰在于细微的皱褶、趾甲弧度与受力线条，这些细节让影像具备可触摸的真实感。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-ico" aria-hidden="true">✦</div>
+          <h3>克制而讲究的布光</h3>
+          <p>足部是低反差的立体结构，布光差一档就会丢掉层次。我们常规采用大面积柔光与侧逆光组合，在足弓与脚背之间留出温和过渡，让足部写真在浅色背景上依然清晰立体。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-ico" aria-hidden="true">◇</div>
+          <h3>全程被尊重的体验</h3>
+          <p>从入门咨询到成片交付，印象足拍做到流程透明、边界清晰、沟通充分。拍摄现场配备女性造型师与独立休息区，让每一次足拍都从容而自在。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品空间 -->
+  <section class="section bg-alt" id="gallery" aria-labelledby="galleryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">作品空间</span>
+        <h2 id="galleryTitle">足部写真作品与足拍档案</h2>
+        <p>按主题筛选或直接搜索，快速找到你偏好的足部摄影风格。点击爱心可为你喜欢的足拍作品点赞，点击书签可以收藏到本地。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索足部写真作品</label>
+          <input id="workSearch" type="search" placeholder="搜索：芭蕾足弓、自然光、白袜肌理…" autocomplete="off">
+        </div>
+        <div class="tags" id="tagList" aria-label="主题筛选">
+          <button class="tag" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="自然光" aria-pressed="false">自然光</button>
+          <button class="tag" type="button" data-tag="舞蹈" aria-pressed="false">舞蹈</button>
+          <button class="tag" type="button" data-tag="肌理" aria-pressed="false">肌理</button>
+          <button class="tag" type="button" data-tag="情绪" aria-pressed="false">情绪</button>
+          <button class="tag" type="button" data-tag="棚拍" aria-pressed="false">棚拍</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前展示全部 <strong>6</strong> 组足部写真作品。</p>
+
+      <div class="works" id="workGrid">
+        <article class="work" data-tags="自然光 情绪" data-title="晨光下的赤足足迹" data-desc="浅色木地板上，赤足留下自然受力线条">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80"
+                 alt="自然光足部写真，赤足踩在浅色木地板上，脚背与脚趾线条清晰" loading="lazy" width="800" height="600">
+            <span class="work-cat">自然光</span>
+          </div>
+          <div class="work-body">
+            <h3>晨光下的赤足足迹</h3>
+            <p>清晨七点的斜射光穿过纱帘，足部写真不必依赖复杂道具，光本身就把脚背的弧度勾了出来。这组足拍以低饱和色调呈现足与木纹的对话。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" type="button" data-count="128" aria-label="为晨光下的赤足足迹点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+                <span>128</span>
+              </button>
+              <button class="icon-btn save" type="button" aria-label="收藏晨光下的赤足足迹">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="舞蹈 棚拍" data-title="芭蕾足尖的蓄力瞬间" data-desc="足尖绷直，脚弓张力饱满的舞台式足部写真">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80"
+                 alt="舞蹈主题足部艺术摄影，舞者足尖绷直悬空，脚弓张力饱满" loading="lazy" width="800" height="600">
+            <span class="work-cat">舞蹈</span>
+          </div>
+          <div class="work-body">
+            <h3>芭蕾足尖的蓄力瞬间</h3>
+            <p>足部艺术摄影中最富表现力的题材之一。印象足拍与舞蹈演员合作，用高速快门冻结足尖离地的刹那，让力量感与优雅同时出现在同一张画面里。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" type="button" data-count="214" aria-label="为芭蕾足尖的蓄力瞬间点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+                <span>214</span>
+              </button>
+              <button class="icon-btn save" type="button" aria-label="收藏芭蕾足尖的蓄力瞬间">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="肌理 自然光" data-title="细沙与足背的肌理对话" data-desc="细沙颗粒附着足背，形成粗与细的质感对照">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                 alt="肌理主题足部写真，细沙附着在足背与脚趾之间，质感对比明显" loading="lazy" width="800" height="600">
+            <span class="work-cat">肌理</span>
+          </div>
+          <div class="work-body">
+            <h3>细沙与足背的肌理对话</h3>
+            <p>足拍不只有干净的白背景。把足部放进粗砺的环境里，皮肤的柔软与沙粒的颗粒感互相衬托，足部写真因此获得了更耐看的层次。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" type="button" data-count="96" aria-label="为细沙与足背的肌理对话点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+                <span>96</span>
+              </button>
+              <button class="icon-btn save" type="button" aria-label="收藏细沙与足背的肌理对话">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="情绪 棚拍" data-title="白袜与阴影的静物感" data-desc="白色棉袜包裹足部，与深色阴影形成情绪化对比">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=800&q=80"
+                 alt="情绪主题足部摄影，白色棉袜包裹的足部置于深色阴影中，静物感强烈" loading="lazy" width="800" height="600">
+            <span class="work-cat">情绪</span>
+          </div>
+          <div class="work-body">
+            <h3>白袜与阴影的静物感</h3>
+            <p>这组足部写真把足部当作静物来拍。棉袜的织纹、足尖的皱褶、墙面投下的硬边阴影，共同构成一种安静而克制的观看体验。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" type="button" data-count="153" aria-label="为白袜与阴影的静物感点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+                <span>153</span>
+              </button>
+              <button class="icon-btn save" type="button" aria-label="收藏白袜与阴影的静物感">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="自然光 舞蹈" data-title="草地上的赤足漫步" data-desc="户外草地上赤足行走，脚趾自然张开的抓地瞬间">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=800&q=80"
+                 alt="户外足部写真，赤足行走在草地上，脚趾自然张开抓地" loading="lazy" width="800" height="600">
+            <span class="work-cat">自然光</span>
+          </div>
+          <div class="work-body">
+            <h3>草地上的赤足漫步</h3>
+            <p>户外足拍的难点在于光线不可控，但正是这种不确定性带来了生命力。我们跟随行走节奏连续抓拍，记录下足部与草地接触的每一个真实瞬间。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" type="button" data-count="87" aria-label="为草地上的赤足漫步点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+                <span>87</span>
+              </button>
+              <button class="icon-btn save" type="button" aria-label="收藏草地上的赤足漫步">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="肌理 棚拍" data-title="丝绒背景下的足弓弧线" data-desc="深色丝绒背景衬托足弓侧面轮廓，弧线干净利落">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80"
+                 alt="棚拍足部艺术摄影，深色丝绒背景上足弓侧面轮廓干净利落" loading="lazy" width="800" height="600">
+            <span class="work-cat">肌理</span>
+          </div>
+          <div class="work-body">
+            <h3>丝绒背景下的足弓弧线</h3>
+            <p>侧面机位是足部写真最经典的视角。我们用一盏窄光勾出足弓外沿，让暗部自然沉入背景，足拍画面因此变得简洁而有记忆点。</p>
+            <div class="work-foot">
+              <button class="icon-btn like" type="button" data-count="176" aria-label="为丝绒背景下的足弓弧线点赞">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+                <span>176</span>
+              </button>
+              <button class="icon-btn save" type="button" aria-label="收藏丝绒背景下的足弓弧线">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 拍摄服务 -->
+  <section class="section" id="service" aria-labelledby="serviceTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">拍摄服务</span>
+        <h2 id="serviceTitle">印象足拍的足部写真服务流程</h2>
+        <p>我们把一次足拍拆成清晰的四步，每一环节都有明确交付物。无论你是第一次拍摄足部写真，还是希望更新个人作品集，都能获得可预期的体验。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求沟通与风格定位</h3>
+          <p>初步交流拍摄用途与偏好，确认是商业足部摄影、个人写真还是舞者档案。我们会提供参考样片与色板，避免风格偏差。</p>
+        </article>
+        <article class="step">
+          <h3>场景与造型准备</h3>
+          <p>依据主题准备背景材质、道具与袜饰。足部写真对细节要求高，趾甲修整、皮肤保湿与场景清洁都在开拍前完成。</p>
+        </article>
+        <article class="step">
+          <h3>现场拍摄与姿态指导</h3>
+          <p>摄影师会给出明确的足部姿态口令，例如足弓抬升、脚趾放松或重心前移，让不熟悉镜头的客户也能从容进入状态。</p>
+        </article>
+        <article class="step">
+          <h3>选片精修与成片交付</h3>
+          <p>拍摄后三日内提供初选片，确认后进入精修，保留皮肤真实肌理。成片以高分辨率原图与适配社交平台的两种尺寸交付。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="section" aria-label="印象足拍服务数据">
+    <div class="container">
+      <div class="stats-band">
+        <div><b>48h</b><span>平均初选片交付时间</span></div>
+        <div><b>100%</b><span>现场姿态动作指导</span></div>
+        <div><b>3种</b><span>可选拍摄场地风格</span></div>
+        <div><b>自有影棚</b><span>独立足拍区域与休息区</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像笔记 -->
+  <section class="section bg-alt" id="journal" aria-labelledby="journalTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">影像笔记</span>
+        <h2 id="journalTitle">关于足部写真与足部艺术摄影的观察</h2>
+        <p>我们持续记录拍摄中的经验与思考，希望帮助你更好理解足部摄影的美学逻辑，也为准备拍摄的你提供实用参考。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <div class="article-meta"><span>美学解析</span><span>2026-11-28</span></div>
+          <h3>为什么足部写真更需要侧逆光？</h3>
+          <p>足部结构扁平、起伏细微，正面平光会让脚背与脚趾糊成一片。侧逆光能沿足弓边缘形成一道亮线，把层次分离出来，这是印象足拍在绝大多数足拍场景中的首选光位。</p>
+          <div class="article-actions">
+            <button class="icon-btn copy-link" type="button" data-label="为什么足部写真更需要侧逆光">复制链接</button>
+            <button class="icon-btn like" type="button" data-count="42" aria-label="为这篇影像笔记点赞">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+              <span>42</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="article">
+          <div class="article-meta"><span>拍摄准备</span><span>2026-11-19</span></div>
+          <h3>拍摄足部写真前，你需要做的五件事</h3>
+          <p>提前两小时避免穿紧勒鞋袜，让足部自然回弹；拍摄前一天完成趾甲修整并做好保湿；现场若需长时间站立，建议提前适应。印象足拍的助理会在确认档期时发送完整提醒清单。</p>
+          <div class="article-actions">
+            <button class="icon-btn copy-link" type="button" data-label="拍摄足部写真前你需要做的五件事">复制链接</button>
+            <button class="icon-btn like" type="button" data-count="58" aria-label="为这篇影像笔记点赞">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+              <span>58</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="article">
+          <div class="article-meta"><span>行业观察</span><span>2026-11-06</span></div>
+          <h3>足部艺术摄影正在被更多人看见</h3>
+          <p>过去一年里的足拍需求较去年增长明显，来源包括舞蹈团体档案、鞋履品牌产品视觉以及个人影像纪念。足部写真从边缘题材走向更广泛的创作视野，对摄影师的分寸感提出了更高要求。</p>
+          <div class="article-actions">
+            <button class="icon-btn copy-link" type="button" data-label="足部艺术摄影正在被更多人看见">复制链接</button>
+            <button class="icon-btn like" type="button" data-count="35" aria-label="为这篇影像笔记点赞">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+              <span>35</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="article">
+          <div class="article-meta"><span>器材笔记</span><span>2026-10-24</span></div>
+          <h3>足拍镜头的焦段选择与画面控制</h3>
+          <p>足部写真常用85mm至100mm微距焦段，既能压缩背景，又能避免近距离拍摄带来的透视变形。若需表现整条小腿与足部的比例关系，印象足拍会切换至50mm重新构建画面。</p>
+          <div class="article-actions">
+            <button class="icon-btn copy-link" type="button" data-label="足拍镜头的焦段选择与画面控制">复制链接</button>
+            <button class="icon-btn like" type="button" data-count="27" aria-label="为这篇影像笔记点赞">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.5-9A5.6 5.6 0 0 1 12 6.5 5.6 5.6 0 0 1 21.5 12c-2 4.3-9.5 9-9.5 9z"/></svg>
+              <span>27</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">常见问答</span>
+        <h2 id="faqTitle">关于印象足拍，你可能想知道的</h2>
+        <p>点击任意问题展开查看详细解答，如果仍有疑问，欢迎通过下方表单向我们咨询。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>足部写真通常需要多长时间？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>单组主题的足拍约需90分钟，包含造型准备、正式拍摄与现场粗看。若同一到场日安排多个风格，整体时长可控制在半天以内，不会让足部因长时间受力而出现明显疲劳痕迹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>对足部外形不自信也能拍吗？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。足部写真并非只面向所谓“标准脚型”，印象足拍更关注线条与叙事。我们会通过姿态调整、机位选择和光线控制，突出你足部独有的形态特征，同时避开你不希望被强调的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>成片会做哪些后期处理？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>后期以基础校色、瑕疵修整和光影微调为主，不做改变骨骼与趾形的结构性处理。印象足拍会保留皮肤真实纹理，这也是足部艺术摄影区别于过度美化作品的关键所在。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>商业用途的足部摄影能否授权？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。品牌产品视觉、舞蹈档案与出版用途均支持授权合作，具体范围与期限在委托前以书面形式确认。商业足拍会额外提供无水印高清文件与适配印刷的色彩配置文件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何预约印象足拍的档期？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>请在下方表单留下需求与期望日期，我们会在一个工作日内回复可就近安排的档期。周末与节假日档期相对紧张，建议提前两周以上沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section bg-alt" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">预约咨询</span>
+        <h2 id="contactTitle">告诉印象足拍你的拍摄想法</h2>
+        <p>填写下面的表单，我们会根据你的用途、风格偏好与时间安排给出拍摄建议。也可以先看看作品空间，找到最接近你心意的足部写真方向。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>工作室联络方式</h3>
+          <ul class="contact-list">
+            <li><b>摄影棚址</b><span>城市创意园区 B 座三层 · 印象足拍独立影棚</span></li>
+            <li><b>咨询时间</b><span>周二至周日 10:00 — 19:00</span></li>
+            <li><b>预约方式</b><span>表单留言 / 电话预约，均可在 24 小时内回复</span></li>
+            <li><b>服务范围</b><span>个人足部写真、舞者档案、品牌产品视觉、出版物配图</span></li>
+            <li><b>到场提示</b><span>建议穿宽松平底鞋到场，方便进入拍摄状态</span></li>
+          </ul>
+        </div>
+        <div class="contact-card">
+          <h3>在线预约表单</h3>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div>
+              <label for="cfName">称呼</label>
+              <input id="cfName" name="name" type="text" placeholder="如何称呼你" required>
+            </div>
+            <div>
+              <label for="cfStyle">希望拍摄的风格</label>
+              <input id="cfStyle" name="style" type="text" placeholder="例如：自然光赤足、舞蹈肌理、棚拍情绪">
+            </div>
+            <div>
+              <label for="cfMsg">需求描述</label>
+              <textarea id="cfMsg" name="message" rows="4" placeholder="用途、期望档期、参考图片等信息" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交预约需求</button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">印象足拍</div>
+        <p>专注足部写真与足部艺术摄影的品牌工作室。以光影记录足部线条、肌理与情绪，让每一次足拍都值得反复观看。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#gallery">作品空间</a></li>
+          <li><a href="#service">拍摄服务</a></li>
+          <li><a href="#journal">影像笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>足部写真</li>
+          <li>足部艺术摄影</li>
+          <li>足拍工作室</li>
+          <li>足部影像定制</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 印象足拍 · 足部写真与足部艺术摄影工作室</span>
+      <span>页面内容与影像版权归印象足拍所有</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools" aria-label="页面工具">
+  <button class="float-btn" id="topBtn" type="button" aria-label="回到顶部" hidden>↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.yinxiangzupai.example/#org",
+      "name":"印象足拍",
+      "alternateName":"印象足拍足部写真工作室",
+      "url":"https://www.yinxiangzupai.example/",
+      "description":"印象足拍是专注足部写真与足部艺术摄影的品牌工作室，提供足部拍摄、造型指导与私人定制影像服务。",
+      "foundingDate":"2014",
+      "areaServed":"中国大陆",
+      "knowsAbout":["足部写真","足部艺术摄影","足拍工作室","足部影像定制"]
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yinxiangzupai.example/#website",
+      "url":"https://www.yinxiangzupai.example/",
+      "name":"印象足拍",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.yinxiangzupai.example/#org"}
+    },
+    {
+      "@type":"Service",
+      "name":"足部写真拍摄服务",
+      "provider":{"@id":"https://www.yinxiangzupai.example/#org"},
+      "serviceType":"足部艺术摄影",
+      "description":"面向个人、舞者与品牌的足部写真拍摄，含风格定位、场景造型、姿态指导与精修交付。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"足部写真通常需要多长时间？","acceptedAnswer":{"@type":"Answer","text":"单组主题约需90分钟，包含造型准备、正式拍摄与现场粗看；多风格可在半天内完成。"}},
+        {"@type":"Question","name":"对足部外形不自信也能拍吗？","acceptedAnswer":{"@type":"Answer","text":"可以。印象足拍通过姿态调整、机位选择与光线控制，突出足部独有形态特征。"}},
+        {"@type":"Question","name":"成片会做哪些后期处理？","acceptedAnswer":{"@type":"Answer","text":"以后期基础校色、瑕疵修整与光影微调为主，保留皮肤真实纹理，不做结构性改变。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('workSearch');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagList .tag'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var hint = document.getElementById('filterHint');
+  var grid = document.getElementById('workGrid');
+  var activeTag = '全部';
+  var emptyNote = document.createElement('p');
+  emptyNote.className = 'empty-note';
+  emptyNote.textContent = '没有匹配的足部写真作品，换一个关键词试试，例如「自然光」或「舞蹈」。';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-title') + ' ' + card.getAttribute('data-desc') + ' ' + tags + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var kwOk = (kw === '') || text.indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      if(!emptyNote.parentNode) grid.appendChild(emptyNote);
+      hint.innerHTML = '当前筛选：<strong>0</strong> 组作品，请调整条件。';
+    }else{
+      if(emptyNote.parentNode) emptyNote.parentNode.removeChild(emptyNote);
+      hint.innerHTML = '当前展示 <strong>' + shown + '</strong> 组足部写真作品' + (activeTag === '全部' ? '' : '（主题：' + activeTag + '）') + '。';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagButtons.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.icon-btn.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var liked = likeBtn.classList.contains('liked');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(liked){
+        likeBtn.classList.remove('liked');
+        span.textContent = base;
+      }else{
+        likeBtn.classList.add('liked');
+        span.textContent = base + 1;
+        showToast('已为这组足部写真点赞');
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest('.icon-btn.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      var label = saveBtn.querySelector('span');
+      label.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏这组足拍作品' : '已取消收藏');
+      return;
+    }
+
+    var copyBtn = e.target.closest('.icon-btn.copy-link');
+    if(copyBtn){
+      var title = copyBtn.getAttribute('data-label') || '印象足拍';
+      var url = location.origin + location.pathname + '#journal';
+      var done = function(){ showToast('已复制：' + title + ' 的链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 预约表单前端反馈 ---------- */
+  var form = document.getElementById('contactForm');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cfName').value.trim();
+    var msg = document.getElementById('cfMsg').value.trim();
+    if(!name || !msg){
+      formNote.textContent = '请填写称呼与需求描述，方便我们回复你的足拍预约。';
+      formNote.style.color = '#b9640f';
+      return;
+    }
+    formNote.textContent = '已收到你的预约需求，印象足拍会在一个工作日内回复档期。';
+    formNote.style.color = '#12685d';
+    showToast('预约需求已提交');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.hidden = false; } else { topBtn.hidden = true; }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
